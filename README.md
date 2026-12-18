@@ -6,6 +6,11 @@ A practical, end-to-end tabular machine-learning project. It validates a labelle
 
 > **Critical limitation:** the included 950-row dataset is synthetic. The evaluation metrics are calculated on one held-out split from that synthetic dataset. They are not evidence of performance on real customers, not a production-ready churn model, and not suitable for automated customer decisions.
 
+
+## Live demo
+
+[Open the deployed Streamlit application](https://trinitysege-customer-churn-ml-model-studio-app-rhnh94.streamlit.app/)
+
 ## What this demonstrates
 
 - Reproducible train/test splitting with a fixed random seed and class stratification.
