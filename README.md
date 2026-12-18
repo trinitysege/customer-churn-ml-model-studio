@@ -1,5 +1,8 @@
 # Customer Churn — ML Model Development Studio
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 [![Python CI](https://github.com/trinitysege/customer-churn-ml-model-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/trinitysege/customer-churn-ml-model-studio/actions/workflows/ci.yml)
 
 A practical, end-to-end tabular machine-learning project. It validates a labelled customer dataset, creates a stratified train/test split, fits two baseline classification pipelines, compares evaluation metrics, explores the classification threshold, inspects model features and scores a hypothetical customer record.
