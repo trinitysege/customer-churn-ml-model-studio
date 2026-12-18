@@ -1,0 +1,951 @@
+customer_id,tenure_months,monthly_charges,support_calls_90d,late_payments_6m,add_on_services,contract_type,internet_service,autopay,payment_method,churn
+CUST-00001,8,43,3,5,2,One year,None,No,Mailed check,1
+CUST-00002,15,56,6,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00003,22,69,1,3,1,Month-to-month,Fiber,No,Credit card,0
+CUST-00004,29,82,4,2,3,One year,None,Yes,Electronic check,0
+CUST-00005,36,95,7,1,0,Two year,DSL,No,Mailed check,0
+CUST-00006,43,108,2,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00007,50,121,5,5,4,One year,None,No,Credit card,1
+CUST-00008,57,134,0,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00009,64,147,3,3,3,Month-to-month,Fiber,No,Mailed check,0
+CUST-00010,71,40,6,2,0,One year,None,Yes,Bank transfer,1
+CUST-00011,6,53,1,1,2,Two year,DSL,No,Credit card,0
+CUST-00012,13,66,4,0,4,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00013,20,79,7,5,1,One year,None,No,Mailed check,1
+CUST-00014,27,92,2,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00015,34,105,5,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00016,41,118,0,2,2,One year,None,Yes,Electronic check,0
+CUST-00017,48,131,3,1,4,Two year,DSL,No,Mailed check,0
+CUST-00018,55,144,6,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00019,62,37,1,5,3,One year,None,No,Credit card,1
+CUST-00020,69,50,4,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00021,4,63,7,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00022,11,76,2,2,4,One year,None,Yes,Bank transfer,0
+CUST-00023,18,89,5,1,1,Two year,DSL,No,Credit card,0
+CUST-00024,25,102,0,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00025,32,115,3,5,0,One year,None,No,Mailed check,1
+CUST-00026,39,128,6,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00027,46,141,1,3,4,Month-to-month,Fiber,No,Credit card,0
+CUST-00028,53,34,4,2,1,One year,None,Yes,Electronic check,0
+CUST-00029,60,47,7,1,3,Two year,DSL,No,Mailed check,0
+CUST-00030,67,60,2,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00031,2,73,5,5,2,One year,None,No,Credit card,1
+CUST-00032,9,86,0,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00033,16,99,3,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00034,23,112,6,2,3,One year,None,Yes,Bank transfer,1
+CUST-00035,30,125,1,1,0,Two year,DSL,No,Credit card,0
+CUST-00036,37,138,4,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00037,44,31,7,5,4,One year,None,No,Mailed check,1
+CUST-00038,51,44,2,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00039,58,57,5,3,3,Month-to-month,Fiber,No,Credit card,1
+CUST-00040,65,70,0,2,0,One year,None,Yes,Electronic check,0
+CUST-00041,72,83,3,1,2,Two year,DSL,No,Mailed check,0
+CUST-00042,7,96,6,0,4,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00043,14,109,1,5,1,One year,None,No,Credit card,1
+CUST-00044,21,122,4,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00045,28,135,7,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00046,35,148,2,2,2,One year,None,Yes,Bank transfer,0
+CUST-00047,42,41,5,1,4,Two year,DSL,No,Credit card,0
+CUST-00048,49,54,0,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00049,56,67,3,5,3,One year,None,No,Mailed check,1
+CUST-00050,63,80,6,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00051,70,93,1,3,2,Month-to-month,Fiber,No,Credit card,0
+CUST-00052,5,106,4,2,4,One year,None,Yes,Electronic check,0
+CUST-00053,12,119,7,1,1,Two year,DSL,No,Mailed check,0
+CUST-00054,19,132,2,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00055,26,145,5,5,0,One year,None,No,Credit card,1
+CUST-00056,33,38,0,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00057,40,51,3,3,4,Month-to-month,Fiber,No,Mailed check,0
+CUST-00058,47,64,6,2,1,One year,None,Yes,Bank transfer,1
+CUST-00059,54,77,1,1,3,Two year,DSL,No,Credit card,0
+CUST-00060,61,90,4,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00061,68,103,7,5,2,One year,None,No,Mailed check,1
+CUST-00062,3,116,2,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00063,10,129,5,3,1,Month-to-month,Fiber,No,Credit card,1
+CUST-00064,17,142,0,2,3,One year,None,Yes,Electronic check,0
+CUST-00065,24,35,3,1,0,Two year,DSL,No,Mailed check,0
+CUST-00066,31,48,6,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00067,38,61,1,5,4,One year,None,No,Credit card,1
+CUST-00068,45,74,4,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00069,52,87,7,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00070,59,100,2,2,0,One year,None,Yes,Bank transfer,0
+CUST-00071,66,113,5,1,2,Two year,DSL,No,Credit card,0
+CUST-00072,1,126,0,0,4,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00073,8,139,3,5,1,One year,None,No,Mailed check,1
+CUST-00074,15,32,6,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00075,22,45,1,3,0,Month-to-month,Fiber,No,Credit card,0
+CUST-00076,29,58,4,2,2,One year,None,Yes,Electronic check,0
+CUST-00077,36,71,7,1,4,Two year,DSL,No,Mailed check,0
+CUST-00078,43,84,2,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00079,50,97,5,5,3,One year,None,No,Credit card,1
+CUST-00080,57,110,0,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00081,64,123,3,3,2,Month-to-month,Fiber,No,Mailed check,0
+CUST-00082,71,136,6,2,4,One year,None,Yes,Bank transfer,1
+CUST-00083,6,149,1,1,1,Two year,DSL,No,Credit card,0
+CUST-00084,13,42,4,0,3,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00085,20,55,7,5,0,One year,None,No,Mailed check,1
+CUST-00086,27,68,2,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00087,34,81,5,3,4,Month-to-month,Fiber,No,Credit card,1
+CUST-00088,41,94,0,2,1,One year,None,Yes,Electronic check,0
+CUST-00089,48,107,3,1,3,Two year,DSL,No,Mailed check,0
+CUST-00090,55,120,6,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00091,62,133,1,5,2,One year,None,No,Credit card,1
+CUST-00092,69,146,4,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00093,4,39,7,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00094,11,52,2,2,3,One year,None,Yes,Bank transfer,0
+CUST-00095,18,65,5,1,0,Two year,DSL,No,Credit card,0
+CUST-00096,25,78,0,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00097,32,91,3,5,4,One year,None,No,Mailed check,1
+CUST-00098,39,104,6,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00099,46,117,1,3,3,Month-to-month,Fiber,No,Credit card,0
+CUST-00100,53,130,4,2,0,One year,None,Yes,Electronic check,0
+CUST-00101,60,143,7,1,2,Two year,DSL,No,Mailed check,0
+CUST-00102,67,36,2,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00103,2,49,5,5,1,One year,None,No,Credit card,1
+CUST-00104,9,62,0,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00105,16,75,3,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00106,23,88,6,2,2,One year,None,Yes,Bank transfer,1
+CUST-00107,30,101,1,1,4,Two year,DSL,No,Credit card,0
+CUST-00108,37,114,4,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00109,44,127,7,5,3,One year,None,No,Mailed check,1
+CUST-00110,51,140,2,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00111,58,33,5,3,2,Month-to-month,Fiber,No,Credit card,1
+CUST-00112,65,46,0,2,4,One year,None,Yes,Electronic check,0
+CUST-00113,72,59,3,1,1,Two year,DSL,No,Mailed check,0
+CUST-00114,7,72,6,0,3,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00115,14,85,1,5,0,One year,None,No,Credit card,1
+CUST-00116,21,98,4,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00117,28,111,7,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00118,35,124,2,2,1,One year,None,Yes,Bank transfer,0
+CUST-00119,42,137,5,1,3,Two year,DSL,No,Credit card,0
+CUST-00120,49,30,0,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00121,56,43,3,5,2,One year,None,No,Mailed check,1
+CUST-00122,63,56,6,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00123,70,69,1,3,1,Month-to-month,Fiber,No,Credit card,0
+CUST-00124,5,82,4,2,3,One year,None,Yes,Electronic check,0
+CUST-00125,12,95,7,1,0,Two year,DSL,No,Mailed check,0
+CUST-00126,19,108,2,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00127,26,121,5,5,4,One year,None,No,Credit card,1
+CUST-00128,33,134,0,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00129,40,147,3,3,3,Month-to-month,Fiber,No,Mailed check,0
+CUST-00130,47,40,6,2,0,One year,None,Yes,Bank transfer,1
+CUST-00131,54,53,1,1,2,Two year,DSL,No,Credit card,0
+CUST-00132,61,66,4,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00133,68,79,7,5,1,One year,None,No,Mailed check,1
+CUST-00134,3,92,2,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00135,10,105,5,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00136,17,118,0,2,2,One year,None,Yes,Electronic check,0
+CUST-00137,24,131,3,1,4,Two year,DSL,No,Mailed check,0
+CUST-00138,31,144,6,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00139,38,37,1,5,3,One year,None,No,Credit card,1
+CUST-00140,45,50,4,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00141,52,63,7,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00142,59,76,2,2,4,One year,None,Yes,Bank transfer,0
+CUST-00143,66,89,5,1,1,Two year,DSL,No,Credit card,0
+CUST-00144,1,102,0,0,3,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00145,8,115,3,5,0,One year,None,No,Mailed check,1
+CUST-00146,15,128,6,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00147,22,141,1,3,4,Month-to-month,Fiber,No,Credit card,0
+CUST-00148,29,34,4,2,1,One year,None,Yes,Electronic check,1
+CUST-00149,36,47,7,1,3,Two year,DSL,No,Mailed check,0
+CUST-00150,43,60,2,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00151,50,73,5,5,2,One year,None,No,Credit card,1
+CUST-00152,57,86,0,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00153,64,99,3,3,1,Month-to-month,Fiber,No,Mailed check,0
+CUST-00154,71,112,6,2,3,One year,None,Yes,Bank transfer,1
+CUST-00155,6,125,1,1,0,Two year,DSL,No,Credit card,0
+CUST-00156,13,138,4,0,2,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00157,20,31,7,5,4,One year,None,No,Mailed check,1
+CUST-00158,27,44,2,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00159,34,57,5,3,3,Month-to-month,Fiber,No,Credit card,1
+CUST-00160,41,70,0,2,0,One year,None,Yes,Electronic check,0
+CUST-00161,48,83,3,1,2,Two year,DSL,No,Mailed check,0
+CUST-00162,55,96,6,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00163,62,109,1,5,1,One year,None,No,Credit card,1
+CUST-00164,69,122,4,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00165,4,135,7,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00166,11,148,2,2,2,One year,None,Yes,Bank transfer,0
+CUST-00167,18,41,5,1,4,Two year,DSL,No,Credit card,0
+CUST-00168,25,54,0,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00169,32,67,3,5,3,One year,None,No,Mailed check,1
+CUST-00170,39,80,6,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00171,46,93,1,3,2,Month-to-month,Fiber,No,Credit card,0
+CUST-00172,53,106,4,2,4,One year,None,Yes,Electronic check,0
+CUST-00173,60,119,7,1,1,Two year,DSL,No,Mailed check,0
+CUST-00174,67,132,2,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00175,2,145,5,5,0,One year,None,No,Credit card,1
+CUST-00176,9,38,0,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00177,16,51,3,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00178,23,64,6,2,1,One year,None,Yes,Bank transfer,1
+CUST-00179,30,77,1,1,3,Two year,DSL,No,Credit card,0
+CUST-00180,37,90,4,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00181,44,103,7,5,2,One year,None,No,Mailed check,1
+CUST-00182,51,116,2,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00183,58,129,5,3,1,Month-to-month,Fiber,No,Credit card,1
+CUST-00184,65,142,0,2,3,One year,None,Yes,Electronic check,0
+CUST-00185,72,35,3,1,0,Two year,DSL,No,Mailed check,1
+CUST-00186,7,48,6,0,2,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00187,14,61,1,5,4,One year,None,No,Credit card,1
+CUST-00188,21,74,4,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00189,28,87,7,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00190,35,100,2,2,0,One year,None,Yes,Bank transfer,0
+CUST-00191,42,113,5,1,2,Two year,DSL,No,Credit card,0
+CUST-00192,49,126,0,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00193,56,139,3,5,1,One year,None,No,Mailed check,1
+CUST-00194,63,32,6,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00195,70,45,1,3,0,Month-to-month,Fiber,No,Credit card,0
+CUST-00196,5,58,4,2,2,One year,None,Yes,Electronic check,0
+CUST-00197,12,71,7,1,4,Two year,DSL,No,Mailed check,0
+CUST-00198,19,84,2,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00199,26,97,5,5,3,One year,None,No,Credit card,1
+CUST-00200,33,110,0,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00201,40,123,3,3,2,Month-to-month,Fiber,No,Mailed check,0
+CUST-00202,47,136,6,2,4,One year,None,Yes,Bank transfer,1
+CUST-00203,54,149,1,1,1,Two year,DSL,No,Credit card,0
+CUST-00204,61,42,4,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00205,68,55,7,5,0,One year,None,No,Mailed check,1
+CUST-00206,3,68,2,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00207,10,81,5,3,4,Month-to-month,Fiber,No,Credit card,1
+CUST-00208,17,94,0,2,1,One year,None,Yes,Electronic check,0
+CUST-00209,24,107,3,1,3,Two year,DSL,No,Mailed check,0
+CUST-00210,31,120,6,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00211,38,133,1,5,2,One year,None,No,Credit card,1
+CUST-00212,45,146,4,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00213,52,39,7,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00214,59,52,2,2,3,One year,None,Yes,Bank transfer,0
+CUST-00215,66,65,5,1,0,Two year,DSL,No,Credit card,0
+CUST-00216,1,78,0,0,2,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00217,8,91,3,5,4,One year,None,No,Mailed check,1
+CUST-00218,15,104,6,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00219,22,117,1,3,3,Month-to-month,Fiber,No,Credit card,0
+CUST-00220,29,130,4,2,0,One year,None,Yes,Electronic check,0
+CUST-00221,36,143,7,1,2,Two year,DSL,No,Mailed check,0
+CUST-00222,43,36,2,0,4,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00223,50,49,5,5,1,One year,None,No,Credit card,1
+CUST-00224,57,62,0,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00225,64,75,3,3,0,Month-to-month,Fiber,No,Mailed check,0
+CUST-00226,71,88,6,2,2,One year,None,Yes,Bank transfer,1
+CUST-00227,6,101,1,1,4,Two year,DSL,No,Credit card,0
+CUST-00228,13,114,4,0,1,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00229,20,127,7,5,3,One year,None,No,Mailed check,1
+CUST-00230,27,140,2,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00231,34,33,5,3,2,Month-to-month,Fiber,No,Credit card,1
+CUST-00232,41,46,0,2,4,One year,None,Yes,Electronic check,0
+CUST-00233,48,59,3,1,1,Two year,DSL,No,Mailed check,0
+CUST-00234,55,72,6,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00235,62,85,1,5,0,One year,None,No,Credit card,1
+CUST-00236,69,98,4,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00237,4,111,7,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00238,11,124,2,2,1,One year,None,Yes,Bank transfer,0
+CUST-00239,18,137,5,1,3,Two year,DSL,No,Credit card,0
+CUST-00240,25,30,0,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00241,32,43,3,5,2,One year,None,No,Mailed check,1
+CUST-00242,39,56,6,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00243,46,69,1,3,1,Month-to-month,Fiber,No,Credit card,0
+CUST-00244,53,82,4,2,3,One year,None,Yes,Electronic check,0
+CUST-00245,60,95,7,1,0,Two year,DSL,No,Mailed check,0
+CUST-00246,67,108,2,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00247,2,121,5,5,4,One year,None,No,Credit card,1
+CUST-00248,9,134,0,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00249,16,147,3,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00250,23,40,6,2,0,One year,None,Yes,Bank transfer,1
+CUST-00251,30,53,1,1,2,Two year,DSL,No,Credit card,0
+CUST-00252,37,66,4,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00253,44,79,7,5,1,One year,None,No,Mailed check,1
+CUST-00254,51,92,2,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00255,58,105,5,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00256,65,118,0,2,2,One year,None,Yes,Electronic check,0
+CUST-00257,72,131,3,1,4,Two year,DSL,No,Mailed check,0
+CUST-00258,7,144,6,0,1,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00259,14,37,1,5,3,One year,None,No,Credit card,1
+CUST-00260,21,50,4,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00261,28,63,7,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00262,35,76,2,2,4,One year,None,Yes,Bank transfer,0
+CUST-00263,42,89,5,1,1,Two year,DSL,No,Credit card,0
+CUST-00264,49,102,0,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00265,56,115,3,5,0,One year,None,No,Mailed check,1
+CUST-00266,63,128,6,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00267,70,141,1,3,4,Month-to-month,Fiber,No,Credit card,0
+CUST-00268,5,34,4,2,1,One year,None,Yes,Electronic check,0
+CUST-00269,12,47,7,1,3,Two year,DSL,No,Mailed check,0
+CUST-00270,19,60,2,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00271,26,73,5,5,2,One year,None,No,Credit card,1
+CUST-00272,33,86,0,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00273,40,99,3,3,1,Month-to-month,Fiber,No,Mailed check,0
+CUST-00274,47,112,6,2,3,One year,None,Yes,Bank transfer,1
+CUST-00275,54,125,1,1,0,Two year,DSL,No,Credit card,0
+CUST-00276,61,138,4,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00277,68,31,7,5,4,One year,None,No,Mailed check,1
+CUST-00278,3,44,2,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00279,10,57,5,3,3,Month-to-month,Fiber,No,Credit card,1
+CUST-00280,17,70,0,2,0,One year,None,Yes,Electronic check,0
+CUST-00281,24,83,3,1,2,Two year,DSL,No,Mailed check,0
+CUST-00282,31,96,6,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00283,38,109,1,5,1,One year,None,No,Credit card,1
+CUST-00284,45,122,4,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00285,52,135,7,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00286,59,148,2,2,2,One year,None,Yes,Bank transfer,0
+CUST-00287,66,41,5,1,4,Two year,DSL,No,Credit card,0
+CUST-00288,1,54,0,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00289,8,67,3,5,3,One year,None,No,Mailed check,1
+CUST-00290,15,80,6,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00291,22,93,1,3,2,Month-to-month,Fiber,No,Credit card,0
+CUST-00292,29,106,4,2,4,One year,None,Yes,Electronic check,0
+CUST-00293,36,119,7,1,1,Two year,DSL,No,Mailed check,0
+CUST-00294,43,132,2,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00295,50,145,5,5,0,One year,None,No,Credit card,1
+CUST-00296,57,38,0,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00297,64,51,3,3,4,Month-to-month,Fiber,No,Mailed check,0
+CUST-00298,71,64,6,2,1,One year,None,Yes,Bank transfer,1
+CUST-00299,6,77,1,1,3,Two year,DSL,No,Credit card,0
+CUST-00300,13,90,4,0,0,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00301,20,103,7,5,2,One year,None,No,Mailed check,1
+CUST-00302,27,116,2,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00303,34,129,5,3,1,Month-to-month,Fiber,No,Credit card,1
+CUST-00304,41,142,0,2,3,One year,None,Yes,Electronic check,0
+CUST-00305,48,35,3,1,0,Two year,DSL,No,Mailed check,0
+CUST-00306,55,48,6,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00307,62,61,1,5,4,One year,None,No,Credit card,1
+CUST-00308,69,74,4,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00309,4,87,7,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00310,11,100,2,2,0,One year,None,Yes,Bank transfer,0
+CUST-00311,18,113,5,1,2,Two year,DSL,No,Credit card,0
+CUST-00312,25,126,0,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00313,32,139,3,5,1,One year,None,No,Mailed check,1
+CUST-00314,39,32,6,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00315,46,45,1,3,0,Month-to-month,Fiber,No,Credit card,0
+CUST-00316,53,58,4,2,2,One year,None,Yes,Electronic check,0
+CUST-00317,60,71,7,1,4,Two year,DSL,No,Mailed check,0
+CUST-00318,67,84,2,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00319,2,97,5,5,3,One year,None,No,Credit card,1
+CUST-00320,9,110,0,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00321,16,123,3,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00322,23,136,6,2,4,One year,None,Yes,Bank transfer,1
+CUST-00323,30,149,1,1,1,Two year,DSL,No,Credit card,0
+CUST-00324,37,42,4,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00325,44,55,7,5,0,One year,None,No,Mailed check,1
+CUST-00326,51,68,2,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00327,58,81,5,3,4,Month-to-month,Fiber,No,Credit card,1
+CUST-00328,65,94,0,2,1,One year,None,Yes,Electronic check,0
+CUST-00329,72,107,3,1,3,Two year,DSL,No,Mailed check,0
+CUST-00330,7,120,6,0,0,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00331,14,133,1,5,2,One year,None,No,Credit card,1
+CUST-00332,21,146,4,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00333,28,39,7,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00334,35,52,2,2,3,One year,None,Yes,Bank transfer,0
+CUST-00335,42,65,5,1,0,Two year,DSL,No,Credit card,0
+CUST-00336,49,78,0,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00337,56,91,3,5,4,One year,None,No,Mailed check,1
+CUST-00338,63,104,6,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00339,70,117,1,3,3,Month-to-month,Fiber,No,Credit card,0
+CUST-00340,5,130,4,2,0,One year,None,Yes,Electronic check,0
+CUST-00341,12,143,7,1,2,Two year,DSL,No,Mailed check,0
+CUST-00342,19,36,2,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00343,26,49,5,5,1,One year,None,No,Credit card,1
+CUST-00344,33,62,0,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00345,40,75,3,3,0,Month-to-month,Fiber,No,Mailed check,0
+CUST-00346,47,88,6,2,2,One year,None,Yes,Bank transfer,1
+CUST-00347,54,101,1,1,4,Two year,DSL,No,Credit card,0
+CUST-00348,61,114,4,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00349,68,127,7,5,3,One year,None,No,Mailed check,1
+CUST-00350,3,140,2,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00351,10,33,5,3,2,Month-to-month,Fiber,No,Credit card,1
+CUST-00352,17,46,0,2,4,One year,None,Yes,Electronic check,0
+CUST-00353,24,59,3,1,1,Two year,DSL,No,Mailed check,0
+CUST-00354,31,72,6,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00355,38,85,1,5,0,One year,None,No,Credit card,1
+CUST-00356,45,98,4,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00357,52,111,7,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00358,59,124,2,2,1,One year,None,Yes,Bank transfer,0
+CUST-00359,66,137,5,1,3,Two year,DSL,No,Credit card,0
+CUST-00360,1,30,0,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00361,8,43,3,5,2,One year,None,No,Mailed check,1
+CUST-00362,15,56,6,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00363,22,69,1,3,1,Month-to-month,Fiber,No,Credit card,0
+CUST-00364,29,82,4,2,3,One year,None,Yes,Electronic check,0
+CUST-00365,36,95,7,1,0,Two year,DSL,No,Mailed check,0
+CUST-00366,43,108,2,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00367,50,121,5,5,4,One year,None,No,Credit card,1
+CUST-00368,57,134,0,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00369,64,147,3,3,3,Month-to-month,Fiber,No,Mailed check,0
+CUST-00370,71,40,6,2,0,One year,None,Yes,Bank transfer,1
+CUST-00371,6,53,1,1,2,Two year,DSL,No,Credit card,0
+CUST-00372,13,66,4,0,4,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00373,20,79,7,5,1,One year,None,No,Mailed check,1
+CUST-00374,27,92,2,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00375,34,105,5,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00376,41,118,0,2,2,One year,None,Yes,Electronic check,0
+CUST-00377,48,131,3,1,4,Two year,DSL,No,Mailed check,0
+CUST-00378,55,144,6,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00379,62,37,1,5,3,One year,None,No,Credit card,1
+CUST-00380,69,50,4,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00381,4,63,7,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00382,11,76,2,2,4,One year,None,Yes,Bank transfer,0
+CUST-00383,18,89,5,1,1,Two year,DSL,No,Credit card,0
+CUST-00384,25,102,0,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00385,32,115,3,5,0,One year,None,No,Mailed check,1
+CUST-00386,39,128,6,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00387,46,141,1,3,4,Month-to-month,Fiber,No,Credit card,0
+CUST-00388,53,34,4,2,1,One year,None,Yes,Electronic check,0
+CUST-00389,60,47,7,1,3,Two year,DSL,No,Mailed check,0
+CUST-00390,67,60,2,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00391,2,73,5,5,2,One year,None,No,Credit card,1
+CUST-00392,9,86,0,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00393,16,99,3,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00394,23,112,6,2,3,One year,None,Yes,Bank transfer,1
+CUST-00395,30,125,1,1,0,Two year,DSL,No,Credit card,0
+CUST-00396,37,138,4,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00397,44,31,7,5,4,One year,None,No,Mailed check,1
+CUST-00398,51,44,2,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00399,58,57,5,3,3,Month-to-month,Fiber,No,Credit card,1
+CUST-00400,65,70,0,2,0,One year,None,Yes,Electronic check,0
+CUST-00401,72,83,3,1,2,Two year,DSL,No,Mailed check,0
+CUST-00402,7,96,6,0,4,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00403,14,109,1,5,1,One year,None,No,Credit card,1
+CUST-00404,21,122,4,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00405,28,135,7,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00406,35,148,2,2,2,One year,None,Yes,Bank transfer,0
+CUST-00407,42,41,5,1,4,Two year,DSL,No,Credit card,1
+CUST-00408,49,54,0,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00409,56,67,3,5,3,One year,None,No,Mailed check,1
+CUST-00410,63,80,6,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00411,70,93,1,3,2,Month-to-month,Fiber,No,Credit card,0
+CUST-00412,5,106,4,2,4,One year,None,Yes,Electronic check,0
+CUST-00413,12,119,7,1,1,Two year,DSL,No,Mailed check,0
+CUST-00414,19,132,2,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00415,26,145,5,5,0,One year,None,No,Credit card,1
+CUST-00416,33,38,0,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00417,40,51,3,3,4,Month-to-month,Fiber,No,Mailed check,0
+CUST-00418,47,64,6,2,1,One year,None,Yes,Bank transfer,1
+CUST-00419,54,77,1,1,3,Two year,DSL,No,Credit card,0
+CUST-00420,61,90,4,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00421,68,103,7,5,2,One year,None,No,Mailed check,1
+CUST-00422,3,116,2,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00423,10,129,5,3,1,Month-to-month,Fiber,No,Credit card,1
+CUST-00424,17,142,0,2,3,One year,None,Yes,Electronic check,0
+CUST-00425,24,35,3,1,0,Two year,DSL,No,Mailed check,0
+CUST-00426,31,48,6,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00427,38,61,1,5,4,One year,None,No,Credit card,1
+CUST-00428,45,74,4,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00429,52,87,7,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00430,59,100,2,2,0,One year,None,Yes,Bank transfer,0
+CUST-00431,66,113,5,1,2,Two year,DSL,No,Credit card,0
+CUST-00432,1,126,0,0,4,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00433,8,139,3,5,1,One year,None,No,Mailed check,1
+CUST-00434,15,32,6,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00435,22,45,1,3,0,Month-to-month,Fiber,No,Credit card,0
+CUST-00436,29,58,4,2,2,One year,None,Yes,Electronic check,0
+CUST-00437,36,71,7,1,4,Two year,DSL,No,Mailed check,0
+CUST-00438,43,84,2,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00439,50,97,5,5,3,One year,None,No,Credit card,1
+CUST-00440,57,110,0,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00441,64,123,3,3,2,Month-to-month,Fiber,No,Mailed check,0
+CUST-00442,71,136,6,2,4,One year,None,Yes,Bank transfer,1
+CUST-00443,6,149,1,1,1,Two year,DSL,No,Credit card,0
+CUST-00444,13,42,4,0,3,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00445,20,55,7,5,0,One year,None,No,Mailed check,1
+CUST-00446,27,68,2,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00447,34,81,5,3,4,Month-to-month,Fiber,No,Credit card,1
+CUST-00448,41,94,0,2,1,One year,None,Yes,Electronic check,0
+CUST-00449,48,107,3,1,3,Two year,DSL,No,Mailed check,0
+CUST-00450,55,120,6,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00451,62,133,1,5,2,One year,None,No,Credit card,1
+CUST-00452,69,146,4,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00453,4,39,7,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00454,11,52,2,2,3,One year,None,Yes,Bank transfer,0
+CUST-00455,18,65,5,1,0,Two year,DSL,No,Credit card,0
+CUST-00456,25,78,0,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00457,32,91,3,5,4,One year,None,No,Mailed check,1
+CUST-00458,39,104,6,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00459,46,117,1,3,3,Month-to-month,Fiber,No,Credit card,0
+CUST-00460,53,130,4,2,0,One year,None,Yes,Electronic check,0
+CUST-00461,60,143,7,1,2,Two year,DSL,No,Mailed check,0
+CUST-00462,67,36,2,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00463,2,49,5,5,1,One year,None,No,Credit card,1
+CUST-00464,9,62,0,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00465,16,75,3,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00466,23,88,6,2,2,One year,None,Yes,Bank transfer,1
+CUST-00467,30,101,1,1,4,Two year,DSL,No,Credit card,0
+CUST-00468,37,114,4,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00469,44,127,7,5,3,One year,None,No,Mailed check,1
+CUST-00470,51,140,2,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00471,58,33,5,3,2,Month-to-month,Fiber,No,Credit card,1
+CUST-00472,65,46,0,2,4,One year,None,Yes,Electronic check,0
+CUST-00473,72,59,3,1,1,Two year,DSL,No,Mailed check,0
+CUST-00474,7,72,6,0,3,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00475,14,85,1,5,0,One year,None,No,Credit card,1
+CUST-00476,21,98,4,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00477,28,111,7,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00478,35,124,2,2,1,One year,None,Yes,Bank transfer,0
+CUST-00479,42,137,5,1,3,Two year,DSL,No,Credit card,0
+CUST-00480,49,30,0,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00481,56,43,3,5,2,One year,None,No,Mailed check,1
+CUST-00482,63,56,6,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00483,70,69,1,3,1,Month-to-month,Fiber,No,Credit card,0
+CUST-00484,5,82,4,2,3,One year,None,Yes,Electronic check,0
+CUST-00485,12,95,7,1,0,Two year,DSL,No,Mailed check,0
+CUST-00486,19,108,2,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00487,26,121,5,5,4,One year,None,No,Credit card,1
+CUST-00488,33,134,0,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00489,40,147,3,3,3,Month-to-month,Fiber,No,Mailed check,0
+CUST-00490,47,40,6,2,0,One year,None,Yes,Bank transfer,1
+CUST-00491,54,53,1,1,2,Two year,DSL,No,Credit card,0
+CUST-00492,61,66,4,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00493,68,79,7,5,1,One year,None,No,Mailed check,1
+CUST-00494,3,92,2,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00495,10,105,5,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00496,17,118,0,2,2,One year,None,Yes,Electronic check,0
+CUST-00497,24,131,3,1,4,Two year,DSL,No,Mailed check,0
+CUST-00498,31,144,6,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00499,38,37,1,5,3,One year,None,No,Credit card,1
+CUST-00500,45,50,4,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00501,52,63,7,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00502,59,76,2,2,4,One year,None,Yes,Bank transfer,0
+CUST-00503,66,89,5,1,1,Two year,DSL,No,Credit card,0
+CUST-00504,1,102,0,0,3,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00505,8,115,3,5,0,One year,None,No,Mailed check,1
+CUST-00506,15,128,6,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00507,22,141,1,3,4,Month-to-month,Fiber,No,Credit card,0
+CUST-00508,29,34,4,2,1,One year,None,Yes,Electronic check,0
+CUST-00509,36,47,7,1,3,Two year,DSL,No,Mailed check,0
+CUST-00510,43,60,2,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00511,50,73,5,5,2,One year,None,No,Credit card,1
+CUST-00512,57,86,0,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00513,64,99,3,3,1,Month-to-month,Fiber,No,Mailed check,0
+CUST-00514,71,112,6,2,3,One year,None,Yes,Bank transfer,1
+CUST-00515,6,125,1,1,0,Two year,DSL,No,Credit card,0
+CUST-00516,13,138,4,0,2,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00517,20,31,7,5,4,One year,None,No,Mailed check,1
+CUST-00518,27,44,2,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00519,34,57,5,3,3,Month-to-month,Fiber,No,Credit card,1
+CUST-00520,41,70,0,2,0,One year,None,Yes,Electronic check,0
+CUST-00521,48,83,3,1,2,Two year,DSL,No,Mailed check,0
+CUST-00522,55,96,6,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00523,62,109,1,5,1,One year,None,No,Credit card,1
+CUST-00524,69,122,4,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00525,4,135,7,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00526,11,148,2,2,2,One year,None,Yes,Bank transfer,0
+CUST-00527,18,41,5,1,4,Two year,DSL,No,Credit card,0
+CUST-00528,25,54,0,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00529,32,67,3,5,3,One year,None,No,Mailed check,1
+CUST-00530,39,80,6,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00531,46,93,1,3,2,Month-to-month,Fiber,No,Credit card,0
+CUST-00532,53,106,4,2,4,One year,None,Yes,Electronic check,0
+CUST-00533,60,119,7,1,1,Two year,DSL,No,Mailed check,0
+CUST-00534,67,132,2,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00535,2,145,5,5,0,One year,None,No,Credit card,1
+CUST-00536,9,38,0,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00537,16,51,3,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00538,23,64,6,2,1,One year,None,Yes,Bank transfer,1
+CUST-00539,30,77,1,1,3,Two year,DSL,No,Credit card,0
+CUST-00540,37,90,4,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00541,44,103,7,5,2,One year,None,No,Mailed check,1
+CUST-00542,51,116,2,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00543,58,129,5,3,1,Month-to-month,Fiber,No,Credit card,1
+CUST-00544,65,142,0,2,3,One year,None,Yes,Electronic check,0
+CUST-00545,72,35,3,1,0,Two year,DSL,No,Mailed check,0
+CUST-00546,7,48,6,0,2,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00547,14,61,1,5,4,One year,None,No,Credit card,1
+CUST-00548,21,74,4,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00549,28,87,7,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00550,35,100,2,2,0,One year,None,Yes,Bank transfer,0
+CUST-00551,42,113,5,1,2,Two year,DSL,No,Credit card,0
+CUST-00552,49,126,0,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00553,56,139,3,5,1,One year,None,No,Mailed check,1
+CUST-00554,63,32,6,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00555,70,45,1,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00556,5,58,4,2,2,One year,None,Yes,Electronic check,0
+CUST-00557,12,71,7,1,4,Two year,DSL,No,Mailed check,0
+CUST-00558,19,84,2,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00559,26,97,5,5,3,One year,None,No,Credit card,1
+CUST-00560,33,110,0,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00561,40,123,3,3,2,Month-to-month,Fiber,No,Mailed check,0
+CUST-00562,47,136,6,2,4,One year,None,Yes,Bank transfer,1
+CUST-00563,54,149,1,1,1,Two year,DSL,No,Credit card,0
+CUST-00564,61,42,4,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00565,68,55,7,5,0,One year,None,No,Mailed check,1
+CUST-00566,3,68,2,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00567,10,81,5,3,4,Month-to-month,Fiber,No,Credit card,1
+CUST-00568,17,94,0,2,1,One year,None,Yes,Electronic check,0
+CUST-00569,24,107,3,1,3,Two year,DSL,No,Mailed check,0
+CUST-00570,31,120,6,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00571,38,133,1,5,2,One year,None,No,Credit card,1
+CUST-00572,45,146,4,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00573,52,39,7,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00574,59,52,2,2,3,One year,None,Yes,Bank transfer,0
+CUST-00575,66,65,5,1,0,Two year,DSL,No,Credit card,0
+CUST-00576,1,78,0,0,2,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00577,8,91,3,5,4,One year,None,No,Mailed check,1
+CUST-00578,15,104,6,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00579,22,117,1,3,3,Month-to-month,Fiber,No,Credit card,0
+CUST-00580,29,130,4,2,0,One year,None,Yes,Electronic check,0
+CUST-00581,36,143,7,1,2,Two year,DSL,No,Mailed check,0
+CUST-00582,43,36,2,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00583,50,49,5,5,1,One year,None,No,Credit card,1
+CUST-00584,57,62,0,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00585,64,75,3,3,0,Month-to-month,Fiber,No,Mailed check,0
+CUST-00586,71,88,6,2,2,One year,None,Yes,Bank transfer,1
+CUST-00587,6,101,1,1,4,Two year,DSL,No,Credit card,0
+CUST-00588,13,114,4,0,1,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00589,20,127,7,5,3,One year,None,No,Mailed check,1
+CUST-00590,27,140,2,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00591,34,33,5,3,2,Month-to-month,Fiber,No,Credit card,1
+CUST-00592,41,46,0,2,4,One year,None,Yes,Electronic check,1
+CUST-00593,48,59,3,1,1,Two year,DSL,No,Mailed check,0
+CUST-00594,55,72,6,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00595,62,85,1,5,0,One year,None,No,Credit card,1
+CUST-00596,69,98,4,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00597,4,111,7,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00598,11,124,2,2,1,One year,None,Yes,Bank transfer,0
+CUST-00599,18,137,5,1,3,Two year,DSL,No,Credit card,0
+CUST-00600,25,30,0,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00601,32,43,3,5,2,One year,None,No,Mailed check,1
+CUST-00602,39,56,6,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00603,46,69,1,3,1,Month-to-month,Fiber,No,Credit card,0
+CUST-00604,53,82,4,2,3,One year,None,Yes,Electronic check,0
+CUST-00605,60,95,7,1,0,Two year,DSL,No,Mailed check,0
+CUST-00606,67,108,2,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00607,2,121,5,5,4,One year,None,No,Credit card,1
+CUST-00608,9,134,0,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00609,16,147,3,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00610,23,40,6,2,0,One year,None,Yes,Bank transfer,1
+CUST-00611,30,53,1,1,2,Two year,DSL,No,Credit card,0
+CUST-00612,37,66,4,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00613,44,79,7,5,1,One year,None,No,Mailed check,1
+CUST-00614,51,92,2,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00615,58,105,5,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00616,65,118,0,2,2,One year,None,Yes,Electronic check,0
+CUST-00617,72,131,3,1,4,Two year,DSL,No,Mailed check,0
+CUST-00618,7,144,6,0,1,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00619,14,37,1,5,3,One year,None,No,Credit card,1
+CUST-00620,21,50,4,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00621,28,63,7,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00622,35,76,2,2,4,One year,None,Yes,Bank transfer,0
+CUST-00623,42,89,5,1,1,Two year,DSL,No,Credit card,0
+CUST-00624,49,102,0,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00625,56,115,3,5,0,One year,None,No,Mailed check,1
+CUST-00626,63,128,6,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00627,70,141,1,3,4,Month-to-month,Fiber,No,Credit card,0
+CUST-00628,5,34,4,2,1,One year,None,Yes,Electronic check,0
+CUST-00629,12,47,7,1,3,Two year,DSL,No,Mailed check,1
+CUST-00630,19,60,2,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00631,26,73,5,5,2,One year,None,No,Credit card,1
+CUST-00632,33,86,0,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00633,40,99,3,3,1,Month-to-month,Fiber,No,Mailed check,0
+CUST-00634,47,112,6,2,3,One year,None,Yes,Bank transfer,1
+CUST-00635,54,125,1,1,0,Two year,DSL,No,Credit card,0
+CUST-00636,61,138,4,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00637,68,31,7,5,4,One year,None,No,Mailed check,1
+CUST-00638,3,44,2,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00639,10,57,5,3,3,Month-to-month,Fiber,No,Credit card,1
+CUST-00640,17,70,0,2,0,One year,None,Yes,Electronic check,0
+CUST-00641,24,83,3,1,2,Two year,DSL,No,Mailed check,0
+CUST-00642,31,96,6,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00643,38,109,1,5,1,One year,None,No,Credit card,1
+CUST-00644,45,122,4,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00645,52,135,7,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00646,59,148,2,2,2,One year,None,Yes,Bank transfer,0
+CUST-00647,66,41,5,1,4,Two year,DSL,No,Credit card,0
+CUST-00648,1,54,0,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00649,8,67,3,5,3,One year,None,No,Mailed check,1
+CUST-00650,15,80,6,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00651,22,93,1,3,2,Month-to-month,Fiber,No,Credit card,0
+CUST-00652,29,106,4,2,4,One year,None,Yes,Electronic check,0
+CUST-00653,36,119,7,1,1,Two year,DSL,No,Mailed check,0
+CUST-00654,43,132,2,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00655,50,145,5,5,0,One year,None,No,Credit card,1
+CUST-00656,57,38,0,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00657,64,51,3,3,4,Month-to-month,Fiber,No,Mailed check,0
+CUST-00658,71,64,6,2,1,One year,None,Yes,Bank transfer,1
+CUST-00659,6,77,1,1,3,Two year,DSL,No,Credit card,0
+CUST-00660,13,90,4,0,0,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00661,20,103,7,5,2,One year,None,No,Mailed check,1
+CUST-00662,27,116,2,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00663,34,129,5,3,1,Month-to-month,Fiber,No,Credit card,1
+CUST-00664,41,142,0,2,3,One year,None,Yes,Electronic check,0
+CUST-00665,48,35,3,1,0,Two year,DSL,No,Mailed check,0
+CUST-00666,55,48,6,0,2,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00667,62,61,1,5,4,One year,None,No,Credit card,1
+CUST-00668,69,74,4,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00669,4,87,7,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00670,11,100,2,2,0,One year,None,Yes,Bank transfer,0
+CUST-00671,18,113,5,1,2,Two year,DSL,No,Credit card,0
+CUST-00672,25,126,0,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00673,32,139,3,5,1,One year,None,No,Mailed check,1
+CUST-00674,39,32,6,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00675,46,45,1,3,0,Month-to-month,Fiber,No,Credit card,0
+CUST-00676,53,58,4,2,2,One year,None,Yes,Electronic check,0
+CUST-00677,60,71,7,1,4,Two year,DSL,No,Mailed check,0
+CUST-00678,67,84,2,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00679,2,97,5,5,3,One year,None,No,Credit card,1
+CUST-00680,9,110,0,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00681,16,123,3,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00682,23,136,6,2,4,One year,None,Yes,Bank transfer,1
+CUST-00683,30,149,1,1,1,Two year,DSL,No,Credit card,0
+CUST-00684,37,42,4,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00685,44,55,7,5,0,One year,None,No,Mailed check,1
+CUST-00686,51,68,2,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00687,58,81,5,3,4,Month-to-month,Fiber,No,Credit card,1
+CUST-00688,65,94,0,2,1,One year,None,Yes,Electronic check,0
+CUST-00689,72,107,3,1,3,Two year,DSL,No,Mailed check,0
+CUST-00690,7,120,6,0,0,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00691,14,133,1,5,2,One year,None,No,Credit card,1
+CUST-00692,21,146,4,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00693,28,39,7,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00694,35,52,2,2,3,One year,None,Yes,Bank transfer,0
+CUST-00695,42,65,5,1,0,Two year,DSL,No,Credit card,0
+CUST-00696,49,78,0,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00697,56,91,3,5,4,One year,None,No,Mailed check,1
+CUST-00698,63,104,6,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00699,70,117,1,3,3,Month-to-month,Fiber,No,Credit card,0
+CUST-00700,5,130,4,2,0,One year,None,Yes,Electronic check,0
+CUST-00701,12,143,7,1,2,Two year,DSL,No,Mailed check,0
+CUST-00702,19,36,2,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00703,26,49,5,5,1,One year,None,No,Credit card,1
+CUST-00704,33,62,0,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00705,40,75,3,3,0,Month-to-month,Fiber,No,Mailed check,0
+CUST-00706,47,88,6,2,2,One year,None,Yes,Bank transfer,1
+CUST-00707,54,101,1,1,4,Two year,DSL,No,Credit card,0
+CUST-00708,61,114,4,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00709,68,127,7,5,3,One year,None,No,Mailed check,1
+CUST-00710,3,140,2,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00711,10,33,5,3,2,Month-to-month,Fiber,No,Credit card,1
+CUST-00712,17,46,0,2,4,One year,None,Yes,Electronic check,0
+CUST-00713,24,59,3,1,1,Two year,DSL,No,Mailed check,0
+CUST-00714,31,72,6,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00715,38,85,1,5,0,One year,None,No,Credit card,1
+CUST-00716,45,98,4,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00717,52,111,7,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00718,59,124,2,2,1,One year,None,Yes,Bank transfer,0
+CUST-00719,66,137,5,1,3,Two year,DSL,No,Credit card,0
+CUST-00720,1,30,0,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00721,8,43,3,5,2,One year,None,No,Mailed check,1
+CUST-00722,15,56,6,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00723,22,69,1,3,1,Month-to-month,Fiber,No,Credit card,0
+CUST-00724,29,82,4,2,3,One year,None,Yes,Electronic check,0
+CUST-00725,36,95,7,1,0,Two year,DSL,No,Mailed check,0
+CUST-00726,43,108,2,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00727,50,121,5,5,4,One year,None,No,Credit card,1
+CUST-00728,57,134,0,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00729,64,147,3,3,3,Month-to-month,Fiber,No,Mailed check,0
+CUST-00730,71,40,6,2,0,One year,None,Yes,Bank transfer,1
+CUST-00731,6,53,1,1,2,Two year,DSL,No,Credit card,0
+CUST-00732,13,66,4,0,4,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00733,20,79,7,5,1,One year,None,No,Mailed check,1
+CUST-00734,27,92,2,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00735,34,105,5,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00736,41,118,0,2,2,One year,None,Yes,Electronic check,0
+CUST-00737,48,131,3,1,4,Two year,DSL,No,Mailed check,0
+CUST-00738,55,144,6,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00739,62,37,1,5,3,One year,None,No,Credit card,1
+CUST-00740,69,50,4,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00741,4,63,7,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00742,11,76,2,2,4,One year,None,Yes,Bank transfer,0
+CUST-00743,18,89,5,1,1,Two year,DSL,No,Credit card,0
+CUST-00744,25,102,0,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00745,32,115,3,5,0,One year,None,No,Mailed check,1
+CUST-00746,39,128,6,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00747,46,141,1,3,4,Month-to-month,Fiber,No,Credit card,0
+CUST-00748,53,34,4,2,1,One year,None,Yes,Electronic check,0
+CUST-00749,60,47,7,1,3,Two year,DSL,No,Mailed check,0
+CUST-00750,67,60,2,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00751,2,73,5,5,2,One year,None,No,Credit card,1
+CUST-00752,9,86,0,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00753,16,99,3,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00754,23,112,6,2,3,One year,None,Yes,Bank transfer,1
+CUST-00755,30,125,1,1,0,Two year,DSL,No,Credit card,0
+CUST-00756,37,138,4,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00757,44,31,7,5,4,One year,None,No,Mailed check,1
+CUST-00758,51,44,2,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00759,58,57,5,3,3,Month-to-month,Fiber,No,Credit card,1
+CUST-00760,65,70,0,2,0,One year,None,Yes,Electronic check,0
+CUST-00761,72,83,3,1,2,Two year,DSL,No,Mailed check,0
+CUST-00762,7,96,6,0,4,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00763,14,109,1,5,1,One year,None,No,Credit card,1
+CUST-00764,21,122,4,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00765,28,135,7,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00766,35,148,2,2,2,One year,None,Yes,Bank transfer,0
+CUST-00767,42,41,5,1,4,Two year,DSL,No,Credit card,0
+CUST-00768,49,54,0,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00769,56,67,3,5,3,One year,None,No,Mailed check,1
+CUST-00770,63,80,6,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00771,70,93,1,3,2,Month-to-month,Fiber,No,Credit card,0
+CUST-00772,5,106,4,2,4,One year,None,Yes,Electronic check,0
+CUST-00773,12,119,7,1,1,Two year,DSL,No,Mailed check,0
+CUST-00774,19,132,2,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00775,26,145,5,5,0,One year,None,No,Credit card,1
+CUST-00776,33,38,0,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00777,40,51,3,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00778,47,64,6,2,1,One year,None,Yes,Bank transfer,1
+CUST-00779,54,77,1,1,3,Two year,DSL,No,Credit card,0
+CUST-00780,61,90,4,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00781,68,103,7,5,2,One year,None,No,Mailed check,1
+CUST-00782,3,116,2,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00783,10,129,5,3,1,Month-to-month,Fiber,No,Credit card,1
+CUST-00784,17,142,0,2,3,One year,None,Yes,Electronic check,0
+CUST-00785,24,35,3,1,0,Two year,DSL,No,Mailed check,0
+CUST-00786,31,48,6,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00787,38,61,1,5,4,One year,None,No,Credit card,1
+CUST-00788,45,74,4,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00789,52,87,7,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00790,59,100,2,2,0,One year,None,Yes,Bank transfer,0
+CUST-00791,66,113,5,1,2,Two year,DSL,No,Credit card,0
+CUST-00792,1,126,0,0,4,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00793,8,139,3,5,1,One year,None,No,Mailed check,1
+CUST-00794,15,32,6,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00795,22,45,1,3,0,Month-to-month,Fiber,No,Credit card,0
+CUST-00796,29,58,4,2,2,One year,None,Yes,Electronic check,0
+CUST-00797,36,71,7,1,4,Two year,DSL,No,Mailed check,0
+CUST-00798,43,84,2,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00799,50,97,5,5,3,One year,None,No,Credit card,1
+CUST-00800,57,110,0,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00801,64,123,3,3,2,Month-to-month,Fiber,No,Mailed check,0
+CUST-00802,71,136,6,2,4,One year,None,Yes,Bank transfer,1
+CUST-00803,6,149,1,1,1,Two year,DSL,No,Credit card,0
+CUST-00804,13,42,4,0,3,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00805,20,55,7,5,0,One year,None,No,Mailed check,1
+CUST-00806,27,68,2,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00807,34,81,5,3,4,Month-to-month,Fiber,No,Credit card,1
+CUST-00808,41,94,0,2,1,One year,None,Yes,Electronic check,0
+CUST-00809,48,107,3,1,3,Two year,DSL,No,Mailed check,0
+CUST-00810,55,120,6,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00811,62,133,1,5,2,One year,None,No,Credit card,1
+CUST-00812,69,146,4,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00813,4,39,7,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00814,11,52,2,2,3,One year,None,Yes,Bank transfer,1
+CUST-00815,18,65,5,1,0,Two year,DSL,No,Credit card,0
+CUST-00816,25,78,0,0,2,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00817,32,91,3,5,4,One year,None,No,Mailed check,1
+CUST-00818,39,104,6,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00819,46,117,1,3,3,Month-to-month,Fiber,No,Credit card,0
+CUST-00820,53,130,4,2,0,One year,None,Yes,Electronic check,0
+CUST-00821,60,143,7,1,2,Two year,DSL,No,Mailed check,0
+CUST-00822,67,36,2,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00823,2,49,5,5,1,One year,None,No,Credit card,1
+CUST-00824,9,62,0,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00825,16,75,3,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00826,23,88,6,2,2,One year,None,Yes,Bank transfer,1
+CUST-00827,30,101,1,1,4,Two year,DSL,No,Credit card,0
+CUST-00828,37,114,4,0,1,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00829,44,127,7,5,3,One year,None,No,Mailed check,1
+CUST-00830,51,140,2,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00831,58,33,5,3,2,Month-to-month,Fiber,No,Credit card,1
+CUST-00832,65,46,0,2,4,One year,None,Yes,Electronic check,0
+CUST-00833,72,59,3,1,1,Two year,DSL,No,Mailed check,0
+CUST-00834,7,72,6,0,3,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00835,14,85,1,5,0,One year,None,No,Credit card,1
+CUST-00836,21,98,4,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00837,28,111,7,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00838,35,124,2,2,1,One year,None,Yes,Bank transfer,0
+CUST-00839,42,137,5,1,3,Two year,DSL,No,Credit card,0
+CUST-00840,49,30,0,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00841,56,43,3,5,2,One year,None,No,Mailed check,1
+CUST-00842,63,56,6,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00843,70,69,1,3,1,Month-to-month,Fiber,No,Credit card,0
+CUST-00844,5,82,4,2,3,One year,None,Yes,Electronic check,0
+CUST-00845,12,95,7,1,0,Two year,DSL,No,Mailed check,0
+CUST-00846,19,108,2,0,2,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00847,26,121,5,5,4,One year,None,No,Credit card,1
+CUST-00848,33,134,0,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00849,40,147,3,3,3,Month-to-month,Fiber,No,Mailed check,0
+CUST-00850,47,40,6,2,0,One year,None,Yes,Bank transfer,1
+CUST-00851,54,53,1,1,2,Two year,DSL,No,Credit card,1
+CUST-00852,61,66,4,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00853,68,79,7,5,1,One year,None,No,Mailed check,1
+CUST-00854,3,92,2,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00855,10,105,5,3,0,Month-to-month,Fiber,No,Credit card,1
+CUST-00856,17,118,0,2,2,One year,None,Yes,Electronic check,0
+CUST-00857,24,131,3,1,4,Two year,DSL,No,Mailed check,0
+CUST-00858,31,144,6,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00859,38,37,1,5,3,One year,None,No,Credit card,1
+CUST-00860,45,50,4,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00861,52,63,7,3,2,Month-to-month,Fiber,No,Mailed check,1
+CUST-00862,59,76,2,2,4,One year,None,Yes,Bank transfer,0
+CUST-00863,66,89,5,1,1,Two year,DSL,No,Credit card,0
+CUST-00864,1,102,0,0,3,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00865,8,115,3,5,0,One year,None,No,Mailed check,1
+CUST-00866,15,128,6,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00867,22,141,1,3,4,Month-to-month,Fiber,No,Credit card,0
+CUST-00868,29,34,4,2,1,One year,None,Yes,Electronic check,0
+CUST-00869,36,47,7,1,3,Two year,DSL,No,Mailed check,0
+CUST-00870,43,60,2,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00871,50,73,5,5,2,One year,None,No,Credit card,1
+CUST-00872,57,86,0,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00873,64,99,3,3,1,Month-to-month,Fiber,No,Mailed check,0
+CUST-00874,71,112,6,2,3,One year,None,Yes,Bank transfer,1
+CUST-00875,6,125,1,1,0,Two year,DSL,No,Credit card,0
+CUST-00876,13,138,4,0,2,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00877,20,31,7,5,4,One year,None,No,Mailed check,1
+CUST-00878,27,44,2,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00879,34,57,5,3,3,Month-to-month,Fiber,No,Credit card,1
+CUST-00880,41,70,0,2,0,One year,None,Yes,Electronic check,0
+CUST-00881,48,83,3,1,2,Two year,DSL,No,Mailed check,0
+CUST-00882,55,96,6,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00883,62,109,1,5,1,One year,None,No,Credit card,1
+CUST-00884,69,122,4,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00885,4,135,7,3,0,Month-to-month,Fiber,No,Mailed check,1
+CUST-00886,11,148,2,2,2,One year,None,Yes,Bank transfer,0
+CUST-00887,18,41,5,1,4,Two year,DSL,No,Credit card,0
+CUST-00888,25,54,0,0,1,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00889,32,67,3,5,3,One year,None,No,Mailed check,1
+CUST-00890,39,80,6,4,0,Two year,DSL,Yes,Bank transfer,1
+CUST-00891,46,93,1,3,2,Month-to-month,Fiber,No,Credit card,0
+CUST-00892,53,106,4,2,4,One year,None,Yes,Electronic check,0
+CUST-00893,60,119,7,1,1,Two year,DSL,No,Mailed check,0
+CUST-00894,67,132,2,0,3,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00895,2,145,5,5,0,One year,None,No,Credit card,1
+CUST-00896,9,38,0,4,2,Two year,DSL,Yes,Electronic check,1
+CUST-00897,16,51,3,3,4,Month-to-month,Fiber,No,Mailed check,1
+CUST-00898,23,64,6,2,1,One year,None,Yes,Bank transfer,1
+CUST-00899,30,77,1,1,3,Two year,DSL,No,Credit card,0
+CUST-00900,37,90,4,0,0,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00901,44,103,7,5,2,One year,None,No,Mailed check,1
+CUST-00902,51,116,2,4,4,Two year,DSL,Yes,Bank transfer,1
+CUST-00903,58,129,5,3,1,Month-to-month,Fiber,No,Credit card,1
+CUST-00904,65,142,0,2,3,One year,None,Yes,Electronic check,0
+CUST-00905,72,35,3,1,0,Two year,DSL,No,Mailed check,0
+CUST-00906,7,48,6,0,2,Month-to-month,Fiber,Yes,Bank transfer,1
+CUST-00907,14,61,1,5,4,One year,None,No,Credit card,1
+CUST-00908,21,74,4,4,1,Two year,DSL,Yes,Electronic check,1
+CUST-00909,28,87,7,3,3,Month-to-month,Fiber,No,Mailed check,1
+CUST-00910,35,100,2,2,0,One year,None,Yes,Bank transfer,0
+CUST-00911,42,113,5,1,2,Two year,DSL,No,Credit card,0
+CUST-00912,49,126,0,0,4,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00913,56,139,3,5,1,One year,None,No,Mailed check,1
+CUST-00914,63,32,6,4,3,Two year,DSL,Yes,Bank transfer,1
+CUST-00915,70,45,1,3,0,Month-to-month,Fiber,No,Credit card,0
+CUST-00916,5,58,4,2,2,One year,None,Yes,Electronic check,0
+CUST-00917,12,71,7,1,4,Two year,DSL,No,Mailed check,0
+CUST-00918,19,84,2,0,1,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00919,26,97,5,5,3,One year,None,No,Credit card,1
+CUST-00920,33,110,0,4,0,Two year,DSL,Yes,Electronic check,1
+CUST-00921,40,123,3,3,2,Month-to-month,Fiber,No,Mailed check,0
+CUST-00922,47,136,6,2,4,One year,None,Yes,Bank transfer,1
+CUST-00923,54,149,1,1,1,Two year,DSL,No,Credit card,0
+CUST-00924,61,42,4,0,3,Month-to-month,Fiber,Yes,Electronic check,0
+CUST-00925,68,55,7,5,0,One year,None,No,Mailed check,1
+CUST-00926,3,68,2,4,2,Two year,DSL,Yes,Bank transfer,1
+CUST-00927,10,81,5,3,4,Month-to-month,Fiber,No,Credit card,1
+CUST-00928,17,94,0,2,1,One year,None,Yes,Electronic check,0
+CUST-00929,24,107,3,1,3,Two year,DSL,No,Mailed check,0
+CUST-00930,31,120,6,0,0,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00931,38,133,1,5,2,One year,None,No,Credit card,1
+CUST-00932,45,146,4,4,4,Two year,DSL,Yes,Electronic check,1
+CUST-00933,52,39,7,3,1,Month-to-month,Fiber,No,Mailed check,1
+CUST-00934,59,52,2,2,3,One year,None,Yes,Bank transfer,0
+CUST-00935,66,65,5,1,0,Two year,DSL,No,Credit card,0
+CUST-00936,1,78,0,0,2,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00937,8,91,3,5,4,One year,None,No,Mailed check,1
+CUST-00938,15,104,6,4,1,Two year,DSL,Yes,Bank transfer,1
+CUST-00939,22,117,1,3,3,Month-to-month,Fiber,No,Credit card,0
+CUST-00940,29,130,4,2,0,One year,None,Yes,Electronic check,0
+CUST-00941,36,143,7,1,2,Two year,DSL,No,Mailed check,0
+CUST-00942,43,36,2,0,4,Month-to-month,Fiber,Yes,Bank transfer,0
+CUST-00943,50,49,5,5,1,One year,None,No,Credit card,1
+CUST-00944,57,62,0,4,3,Two year,DSL,Yes,Electronic check,1
+CUST-00945,64,75,3,3,0,Month-to-month,Fiber,No,Mailed check,0
+CUST-00946,71,88,6,2,2,One year,None,Yes,Bank transfer,1
+CUST-00947,6,101,1,1,4,Two year,DSL,No,Credit card,0
+CUST-00948,13,114,4,0,1,Month-to-month,Fiber,Yes,Electronic check,1
+CUST-00949,20,127,7,5,3,One year,None,No,Mailed check,1
+CUST-00950,27,140,2,4,0,Two year,DSL,Yes,Bank transfer,1
