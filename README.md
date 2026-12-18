@@ -18,15 +18,15 @@ A practical, end-to-end tabular machine-learning project. It validates a labelle
 
 ## Visual previews
 
-**Hold-out ROC curve**
+**Model development workflow**
 
-![ROC curve for the selected sample baseline](assets/roc_curve_preview.jpg)
+![ROC curve for the selected sample baseline](assets/roc_curve_preview.svg)
 
-**Model feature-importance view**
+**Baseline model comparison**
 
-![Feature importance from the selected sample baseline](assets/feature_importance_preview.jpg)
+![Feature importance from the selected sample baseline](assets/feature_importance_preview.svg)
 
-These visual previews and the reference model metrics were generated with random seed 42 from the synthetic data. The interactive Streamlit app recalculates metrics when the user changes experiment settings.
+These SVG previews describe the model workflow and the baseline candidates. The Streamlit app trains the models and calculates hold-out metrics when the experiment is run.
 
 ## Run locally
 
@@ -62,7 +62,7 @@ Load the included `data/customer_churn_synthetic.csv`, choose the test split and
 
 ## Example baseline result (synthetic sample)
 
-With random seed 42 and a stratified 75/25 split, the packaged reference run selects logistic regression by hold-out ROC-AUC (0.8094). At a 0.50 threshold, the same split reports 0.7521 accuracy, 0.6452 precision, 0.6977 recall and 0.6704 F1. See `reports/baseline_metrics_seed42.csv` and `reports/model_card.md`. Metrics may vary slightly across library versions and describe only this artificial sample.
+The app compares both candidates on a stratified hold-out set and selects the higher ROC-AUC baseline for inspection. The metrics depend on the sample, split, random seed and installed library versions; they describe only this synthetic dataset. See `reports/model_card.md` for scope and limitations.
 
 ## Evaluation approach
 
